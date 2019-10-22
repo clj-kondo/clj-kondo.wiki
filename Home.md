@@ -1,1 +1,1 @@
-Welcome to the clj-kondo wiki!
+Welcome to the clj-kondo wiki. We collect some design documents here.
