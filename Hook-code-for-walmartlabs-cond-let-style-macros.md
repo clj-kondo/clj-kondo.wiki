@@ -1,4 +1,5 @@
-At our company, we use a `cond-let` style macro similar to one here: https://github.com/walmartlabs/cond-let
+At our company, we use a `cond-let` style macro similar to one here: https://github.com/walmartlabs/cond-let .
+
 It is similar to https://github.com/Engelberg/better-cond and the hook implementation [here](https://github.com/Engelberg/better-cond/blob/master/resources/clj-kondo.exports/better-cond/better-cond/better_cond/core.clj).
 
 Our implementation is called `cond-xlet` and is designed for ClojureScript and JS ecosystem where Promises are extensively used:
