@@ -6,7 +6,7 @@ Sometimes, you may need to get a source of the form representing the usage of a 
 as reported under `:var-usages` in clj-kondo's analysis results.
 The source is not included in the usage map, but you can get it via a few helper functions.
 
-```
+```clojure
 (defn var-usages
   "Finds usages of var with given name defined in given namespace.
   Both `the-ns` and `var-name` should be symbols."
